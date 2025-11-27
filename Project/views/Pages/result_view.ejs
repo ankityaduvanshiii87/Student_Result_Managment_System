@@ -1,0 +1,32 @@
+<% layout("/layouts/boilerplate") %>
+
+<body>
+    <div class="container mt-5">
+        <h2>Name :<%= student.name %></h2>
+        <h5>Roll No: <%= student.universityRollNo %></h5>
+        <h6>Course: <%= student.course %> | Section: <%= student.section %></h6>
+        <hr>
+
+        <h3>Marks</h3>
+        <table class="table table-bordered mt-3">
+            <thead class="table-dark">
+                <tr>
+                    <th>Subject</th>
+                    <th>Marks</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <% for(let subject in student.result) { %>
+                    <tr>
+                        <td><%= subject %></td>
+                        <td><%= student.result[subject] %></td>
+                    </tr>
+                <% } %>
+            </tbody>
+        </table>
+
+        <br>
+        <a href="/home/result" class="btn btn-secondary">Search Another Result</a>
+    </div>
+</body>

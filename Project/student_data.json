@@ -1,0 +1,184 @@
+{
+  "students": [
+    {
+      "id": 1764112114701,
+      "name": "Aman Verma",
+      "address": "Agra, Uttar Pradesh",
+      "section": "CA",
+      "universityRollNo": "2315510001",
+      "course": "B.Tech CSE",
+      "result": {
+        "Physics": 82,
+        "Chemistry": 77,
+        "Maths": 91,
+        "English": 88,
+        "Computer": 92,
+        "total": 430,
+        "percentage": 86,
+        "grade": "A"
+      }
+    },
+    {
+      "id": 1764112114702,
+      "name": "Riya Sharma",
+      "address": "Delhi",
+      "section": "CB",
+      "universityRollNo": "2315510002",
+      "course": "B.Tech CSE",
+      "result": {
+        "Physics": 71,
+        "Chemistry": 68,
+        "Maths": 74,
+        "English": 80,
+        "Computer": 76,
+        "total": 369,
+        "percentage": 73.8,
+        "grade": "B"
+      }
+    },
+    {
+      "id": 1764112114703,
+      "name": "Kunal Singh",
+      "address": "Kanpur, Uttar Pradesh",
+      "section": "CC",
+      "universityRollNo": "2315510003",
+      "course": "B.Tech IT",
+      "result": {
+        "Physics": 65,
+        "Chemistry": 72,
+        "Maths": 78,
+        "English": 69,
+        "Computer": 74,
+        "total": 358,
+        "percentage": 71.6,
+        "grade": "B"
+      }
+    },
+    {
+      "id": 1764112114704,
+      "name": "Sneha Gupta",
+      "address": "Punjab",
+      "section": "CD",
+      "universityRollNo": "2315510004",
+      "course": "B.Tech ECE",
+      "result": {
+        "Physics": 88,
+        "Chemistry": 90,
+        "Maths": 94,
+        "English": 92,
+        "Computer": 85,
+        "total": 449,
+        "percentage": 89.8,
+        "grade": "A+"
+      }
+    },
+    {
+      "id": 1764112114705,
+      "name": "Aarav Mehta",
+      "address": "Mumbai, Maharashtra",
+      "section": "CA",
+      "universityRollNo": "2315510005",
+      "course": "B.Tech CSE",
+      "result": {
+        "Physics": 59,
+        "Chemistry": 61,
+        "Maths": 72,
+        "English": 66,
+        "Computer": 70,
+        "total": 328,
+        "percentage": 65.6,
+        "grade": "C"
+      }
+    },
+    {
+      "id": 1764112114706,
+      "name": "Priya Yadav",
+      "address": "Noida, Uttar Pradesh",
+      "section": "CB",
+      "universityRollNo": "2315510006",
+      "course": "B.Tech CSE",
+      "result": {
+        "Physics": 78,
+        "Chemistry": 81,
+        "Maths": 86,
+        "English": 84,
+        "Computer": 89,
+        "total": 418,
+        "percentage": 83.6,
+        "grade": "A"
+      }
+    },
+    {
+      "id": 1764112114707,
+      "name": "Arjun Patel",
+      "address": "Gujarat",
+      "section": "CC",
+      "universityRollNo": "2315510007",
+      "course": "B.Tech Civil",
+      "result": {
+        "Physics": 69,
+        "Chemistry": 65,
+        "Maths": 72,
+        "English": 71,
+        "Computer": 67,
+        "total": 344,
+        "percentage": 68.8,
+        "grade": "C"
+      }
+    },
+    {
+      "id": 1764112114708,
+      "name": "Megha Jain",
+      "address": "Bhopal, MP",
+      "section": "CD",
+      "universityRollNo": "2315510008",
+      "course": "B.Tech EEE",
+      "result": {
+        "Physics": 92,
+        "Chemistry": 89,
+        "Maths": 95,
+        "English": 93,
+        "Computer": 88,
+        "total": 457,
+        "percentage": 91.4,
+        "grade": "A+"
+      }
+    },
+    {
+      "id": 1764112114709,
+      "name": "Rohan Das",
+      "address": "Kolkata",
+      "section": "CA",
+      "universityRollNo": "2315510009",
+      "course": "B.Tech ME",
+      "result": {
+        "Physics": 74,
+        "Chemistry": 70,
+        "Maths": 69,
+        "English": 75,
+        "Computer": 72,
+        "total": 360,
+        "percentage": 72,
+        "grade": "B"
+      }
+    },
+    {
+      "id": 1764112114710,
+      "name": "Tanya Kapoor",
+      "address": "Chennai",
+      "section": "CB",
+      "universityRollNo": "2315510010",
+      "course": "B.Tech CSE",
+      "result": {
+        "Physics": 88,
+        "Chemistry": 86,
+        "Maths": 90,
+        "English": 82,
+        "Computer": 91,
+        "total": 437,
+        "percentage": 87.4,
+        "grade": "A"
+      }
+    }
+  ]
+}

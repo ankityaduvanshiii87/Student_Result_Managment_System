@@ -1,0 +1,72 @@
+<% layout("/layouts/boilerplate") %>
+<body>
+    <div class="row ">
+        <div class="col-5 offset-2">
+            <br>
+            <br>
+            <h2>Update Details</h2>
+            <form action="/home/student/<%= student.id %>?_method=PATCH" method="post" novalidate class="needs-validation" class="add">
+                <div class="row">
+                    <div class="mb-3 col-md-8">
+                        <label for="name" class="form-label">Name</label>
+                        <textarea type="text" name="name" placeholder="Name" id="name" class="form-control" required><%= student.name %></textarea>
+                        
+                        <div class="valid-feedback">
+                        Good
+                        </div>
+                        <div class="invalid-feedback">
+                            Price is empty!
+                        </div>
+                    </div>                    
+                </div>
+                <div class="mb-3 col-md-8">
+                    <label for="Roll_no" class="form-label">University Roll_no</label>
+                    <textarea type="number" name="universityRollNo" placeholder="2315510026" id="Roll_no" class="form-control" required><%= student.universityRollNo %></textarea>
+                    <div class="valid-feedback">
+                        Looks good!
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="mb-3 col-md-4">
+                        <label for="Course" class="form-label">Course</label>
+                        <textarea type="text" name="course" placeholder="Course" id="Course" class="form-control" required><%= student.course %></textarea>
+                        
+                        <div class="valid-feedback">
+                        Good
+                        </div>
+                        <div class="invalid-feedback">
+                            Price is empty!
+                        </div>
+                    </div>
+        
+                    <div class="mb-3 col-md-4">
+                    <label for="section" class="form-label" >Section</label>
+                    <textarea type="text" name="section" placeholder="section" id="section" class="form-control" required><%= student.section %></textarea>
+                    <div class="valid-feedback">
+                        Looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                        Country is required!
+                    </div>
+                    </div>
+                    
+                    
+                </div>
+    
+                <div class="mb-3 col-md-8">
+                    <label for="Address" class="form-label">Address</label>
+                    <textarea type="text" name="address" placeholder="Location" id="Address" class="form-control" required><%= student.address %></textarea>
+                    <div class="valid-feedback">
+                        Looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                        Location is required!
+                    </div>
+                </div>
+                <br>
+                <button type="submit" class="btn btn-primary">Update</button>
+            </form>
+        </div>
+    </div>   
+</body>

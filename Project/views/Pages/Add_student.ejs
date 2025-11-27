@@ -1,0 +1,73 @@
+<% layout("/layouts/boilerplate") %>
+<body>
+    <img src="C:\Users\ay220\OneDrive\Desktop\images.jpeg">
+    <div class="row ">
+        <div class="col-5 offset-2">
+            <br>
+            <br>
+            <h2>Fill Details</h2>
+            <form action="/home/student/add" method="post" novalidate class="needs-validation" class="add">
+                <div class="row">
+                    <div class="mb-3 col-md-8">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" name="name" placeholder="Name" id="name" class="form-control" required>
+                        
+                        <div class="valid-feedback">
+                        Good
+                        </div>
+                        <div class="invalid-feedback">
+                            Price is empty!
+                        </div>
+                    </div>                    
+                </div>
+                <div class="mb-3 col-md-8">
+                    <label for="Roll_no" class="form-label">University Roll_no</label>
+                    <input type="number" name="universityRollNo" placeholder="2315510026" id="Roll_no" class="form-control" required>
+                    <div class="valid-feedback">
+                        Looks good!
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="mb-3 col-md-4">
+                        <label for="Course" class="form-label">Course</label>
+                        <input type="text" name="course" placeholder="Course" id="Course" class="form-control" required>
+                        
+                        <div class="valid-feedback">
+                        Good
+                        </div>
+                        <div class="invalid-feedback">
+                            Price is empty!
+                        </div>
+                    </div>
+        
+                    <div class="mb-3 col-md-4">
+                    <label for="section" class="form-label" >Section</label>
+                    <input type="text" name="section" placeholder="section" id="section" class="form-control" required>
+                    <div class="valid-feedback">
+                        Looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                        Country is required!
+                    </div>
+                    </div>
+                    
+                    
+                </div>
+    
+                <div class="mb-3 col-md-8">
+                    <label for="Address" class="form-label">Address</label>
+                    <input type="text" name="address" placeholder="Location" id="Address" class="form-control" required>
+                    <div class="valid-feedback">
+                        Looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                        Location is required!
+                    </div>
+                </div>
+                <br>
+                <button type="submit" class="btn btn-primary">Add</button>
+            </form>
+        </div>
+    </div>   
+</body>
